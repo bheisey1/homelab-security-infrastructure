@@ -81,3 +81,13 @@ A multi-OS home lab and perimeter security environment built on repurposed enter
 * **CompTIA Security+ (`SY0-701`)** — *In Progress*
 * **CompTIA Network+ (`N10-009`)** — *In Progress*
 
+---
+
+## 5. Self-Hosted CompTIA Security+ (`SY0-701`) Study & Slide Search PWA (`FastAPI` + `SQLite FTS5`)
+* **Full-Stack Progressive Web App (`Port 8001`):** Built and deployed a mobile-first `FastAPI` and `SQLite` study PWA (`secplus-pwa.service` via `systemd`) with persistent database storage mounted on `/mnt/4tb/secplus-data`.
+* **Adaptive Weak-Spot Drilling:** Tracks per-question attempt and miss ratios across all 5 `SY0-701` exam domains (`68+` practice questions) to dynamically prioritize missed topics.
+* **Sub-50ms Full-Text PDF Slide Search (`SQLite FTS5`):** Indexed `902` pages of `CompTIA Security+ (SY0-701)` study handouts into a virtual `FTS5` search table with an interactive full-slide reader (`Prev / Next Page` navigation).
+
+## 6. Linux Shell Automation & Scheduled Monitoring (`Bash` + `Cron`)
+* **Automated Storage Threshold Monitoring (`scripts/disk-check.sh`):** Created an executable Bash health-check script (`df` + `awk`) to monitor `/mnt/4tb` capacity, trigger an `80%` utilization alert, and write timestamped entries (`$(date)`).
+* **Scheduled Background Execution (`Cron`):** Configured `crontab` (`0 3 * * 6`) to run weekly capacity audits every Saturday at 3:00 AM without waking idle hard drive platters (`hd-idle`).
